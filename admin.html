@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>D-Day 관리자 · Paper Widgets</title>
+  <link rel="stylesheet" href="/style.css" />
+  <script src="/admin.js" defer></script>
+</head>
+<body>
+  <main class="admin-page">
+    <section class="admin-shell">
+      <header class="admin-head">
+        <div><h1>D-Day 관리자</h1><p>위젯 생성·수정·삭제</p></div>
+        <button type="button" class="admin-btn" id="logoutBtn" hidden>로그아웃</button>
+      </header>
+
+      <section class="login-panel" id="loginPanel">
+        <div class="field"><label for="secretInput">관리자 비밀번호</label><input id="secretInput" type="password" autocomplete="current-password" /></div>
+        <button class="primary-btn" id="loginBtn" type="button">로그인</button>
+        <p class="admin-status" id="loginStatus"></p>
+      </section>
+
+      <section id="adminPanel" hidden>
+        <div class="admin-grid">
+          <section class="list-panel">
+            <h2 class="panel-title">저장된 D-Day</h2>
+            <div class="widget-list" id="widgetList"></div>
+            <button type="button" class="admin-btn" id="newBtn">새 위젯</button>
+          </section>
+          <section class="edit-panel">
+            <h2 class="panel-title">위젯 편집</h2>
+            <form id="editForm">
+              <div class="field"><label for="widgetIdInput">위젯 ID</label><input id="widgetIdInput" required pattern="[A-Za-z0-9_-]{3,64}" placeholder="exam-2027" /></div>
+              <div class="field"><label for="titleInput">일정 이름</label><input id="titleInput" required maxlength="80" /></div>
+              <div class="field"><label for="dateInput">목표 날짜</label><input id="dateInput" type="date" required /></div>
+              <div class="field"><label for="colorInput">배경색</label><input id="colorInput" type="color" value="#FFFFFF" /></div>
+              <label class="checkbox"><input id="darkInput" type="checkbox" /> 다크 모드</label>
+              <div class="actions">
+                <button class="primary-btn" type="submit">저장</button>
+                <button class="danger-btn" id="deleteBtn" type="button">삭제</button>
+                <button class="admin-btn" id="openBtn" type="button">위젯 열기</button>
+              </div>
+              <div class="url-box" id="urlBox">위젯 ID를 입력하면 임베드 주소가 표시됩니다.</div>
+              <p class="admin-status" id="adminStatus"></p>
+            </form>
+          </section>
+        </div>
+      </section>
+    </section>
+  </main>
+</body>
+</html>

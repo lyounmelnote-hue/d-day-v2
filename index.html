@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1" />
+  <title>D-Day · Paper Widgets</title>
+  <link rel="stylesheet" href="/style.css" />
+  <script src="/script.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <section class="widget" id="widget">
+      <header class="header">
+        <h1 class="title">D-Day</h1>
+        <button class="mode-btn" id="modeBtn" type="button">라이트</button>
+      </header>
+      <div class="swatches" id="swatches" aria-label="색상 선택"></div>
+      <section class="card">
+        <p class="card-label">D-Day 정보</p>
+        <div class="empty" id="loading">데이터를 불러오는 중입니다.</div>
+        <div class="result" id="result" hidden>
+          <p class="event-title" id="eventTitle"></p>
+          <p class="dday-number" id="ddayNumber"></p>
+          <p class="dday-copy" id="ddayCopy"></p>
+          <p class="target-date" id="targetDate"></p>
+          <div class="progress"><span id="progressBar"></span></div>
+        </div>
+      </section>
+      <p class="status" id="status"></p>
+    </section>
+  </main>
+</body>
+</html>

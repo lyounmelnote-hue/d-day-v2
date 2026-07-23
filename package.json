@@ -1,0 +1,13 @@
+{
+  "name": "paper-dday-widget-v2-sdk",
+  "version": "2.0.0",
+  "private": true,
+  "type": "commonjs",
+  "engines": { "node": "20.x" },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.57.4"
+  },
+  "scripts": {
+    "check": "node --check api/_supabase.js && node --check api/widget.js && node --check api/admin.js && node --check api/health.js && node --check script.js && node --check admin.js"
+  }
+}

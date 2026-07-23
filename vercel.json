@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "functions": {
+    "api/widget.js": { "maxDuration": 10 },
+    "api/admin.js": { "maxDuration": 10 },
+    "api/health.js": { "maxDuration": 8 }
+  },
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "Content-Security-Policy", "value": "frame-ancestors *;" },
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+        { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=()" }
+      ]
+    }
+  ]
+}
